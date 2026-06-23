@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Definitions for gradients and shadows -->
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080f" />
+      <stop offset="100%" stop-color="#13162a" />
+    </linearGradient>
+    
+    <!-- Code Bracket/Glow Gradient -->
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" /> <!-- Purple -->
+      <stop offset="100%" stop-color="#06b6d4" /> <!-- Cyan -->
+    </linearGradient>
+
+    <!-- Accent Gradient -->
+    <linearGradient id="accentGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" /> <!-- Gold -->
+      <stop offset="100%" stop-color="#f43f5e" /> <!-- Rose/Amber -->
+    </linearGradient>
+
+    <!-- Drop Shadow Filter for Glow Effect -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#8b5cf6" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Rounded Shield Background -->
+  <rect width="512" height="512" rx="140" fill="url(#bgGrad)" stroke="rgba(109, 40, 217, 0.25)" stroke-width="8" />
+
+  <!-- Code Bracket & Monogram "B" with Glow -->
+  <g filter="url(#glow)">
+    <!-- Left Bracket < -->
+    <path d="M150 176 L70 256 L150 336" fill="none" stroke="url(#primaryGrad)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Vertical Spine of the B -->
+    <path d="M230 140 L230 372" fill="none" stroke="url(#primaryGrad)" stroke-width="36" stroke-linecap="round" />
+    
+    <!-- Top loop of the B -->
+    <path d="M230 140 H310 C360 140 360 230 310 230 H230" fill="none" stroke="url(#primaryGrad)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Bottom loop of the B -->
+    <path d="M230 230 H320 C375 230 375 372 320 372 H230" fill="none" stroke="url(#primaryGrad)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Floating Glowing Terminal Dot -->
+    <circle cx="320" cy="245" r="24" fill="url(#accentGrad)" />
+  </g>
+</svg>

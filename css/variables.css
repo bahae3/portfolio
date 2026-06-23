@@ -1,0 +1,55 @@
+/* ==========================================================================
+   1. DESIGN SYSTEM VARIABLES (LIGHT & DARK THEMES)
+   ========================================================================== */
+
+:root {
+  /* Colors - Light Theme (Default) */
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface2: #f1f5f9;
+  --surface3: #e2e8f0;
+  --accent: #6d28d9;
+  --accent-light: #8b5cf6;
+  --glow: #7c3aed;
+  --cyan: #06b6d4;
+  --gold: #d97706;
+  --rose: #e11d48;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-dim: #64748b;
+  --border: rgba(109, 40, 217, 0.15);
+  --nav-bg-scrolled: rgba(248, 250, 252, 0.85);
+  --code-bg: #1e1e1e;
+  --code-text: #d4d4d4;
+
+  /* Typography */
+  --font-head: 'DM Serif Display', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --font-ar: 'Tajawal', sans-serif;
+
+  /* Parameters */
+  --radius: 1rem;
+  --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Colors - Dark Theme Override */
+[data-theme="dark"] {
+  --bg: #07080f;
+  --surface: #0d0f1c;
+  --surface2: #13162a;
+  --surface3: #1a1e35;
+  --accent: #6d28d9;
+  --accent-light: #8b5cf6;
+  --glow: #7c3aed;
+  --cyan: #06b6d4;
+  --gold: #f59e0b;
+  --rose: #f43f5e;
+  --text: #f0f2ff;
+  --text-muted: #8892b0;
+  --text-dim: #4a5568;
+  --border: rgba(109, 40, 217, 0.3);
+  --nav-bg-scrolled: rgba(7, 8, 15, 0.85);
+  --code-bg: var(--surface);
+  --code-text: inherit;
+}
