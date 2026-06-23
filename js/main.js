@@ -16,9 +16,9 @@
   const savedTheme = localStorage.getItem("theme") || "light";
   if (savedTheme === "dark") {
     html.setAttribute("data-theme", "dark");
-    themeToggle.textContent = "☀️";
+    themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
   } else {
-    themeToggle.textContent = "🌙";
+    themeToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
   }
 
   themeToggle.addEventListener("click", () => {
@@ -26,11 +26,11 @@
     if (isDark) {
       html.removeAttribute("data-theme");
       localStorage.setItem("theme", "light");
-      themeToggle.textContent = "🌙";
+      themeToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
     } else {
       html.setAttribute("data-theme", "dark");
       localStorage.setItem("theme", "dark");
-      themeToggle.textContent = "☀️";
+      themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
     }
   });
 
@@ -93,10 +93,9 @@
 
   document.querySelectorAll(".lang-skills").forEach(el => barObserver.observe(el));
 
-  // Set initial widths (hidden via scaleX)
+  // Set initial widths — CSS handles scaleX(0) default, no inline override needed
   document.querySelectorAll(".lang-bar-fill").forEach(fill => {
     fill.style.width = (parseFloat(fill.dataset.width) * 100) + "%";
-    fill.style.transform = "scaleX(0)";
   });
 
   /* ============ PROJECT CARD GLOW ============ */

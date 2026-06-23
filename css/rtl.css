@@ -36,8 +36,6 @@ html[lang="ar"] .timeline::before {
 html[lang="ar"] .timeline-item {
   padding-left: 0;
   padding-right: 2.5rem;
-  border-right: 0.125rem solid var(--border);
-  border-left: none;
 }
 
 html[lang="ar"] .timeline-dot {
