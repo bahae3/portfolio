@@ -128,34 +128,30 @@
   animation: fade-up 0.8s ease 0.5s both;
 }
 
-/* Mock Java Code Card */
+/* VS Code Style Code Card */
 .hero-code-card {
-  background: var(--code-bg);
-  color: var(--code-text);
-  border: 0.0625rem solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.5rem;
+  background: #1e1e1e; /* Force dark background like VS Code */
+  color: #d4d4d4;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.85rem;
   position: relative;
   overflow: hidden;
-}
-
-.hero-code-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 0.0625rem;
-  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.4);
 }
 
 .code-header {
   display: flex;
   align-items: center;
+  background: #252526;
+  border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.05);
+}
+
+.mac-buttons {
+  display: flex;
   gap: 0.375rem;
-  margin-bottom: 1.2rem;
+  padding: 0.75rem 1rem;
 }
 
 .code-dot {
@@ -168,23 +164,56 @@
 .code-dot.yellow { background: #febc2e; }
 .code-dot.green { background: #28c840; }
 
-.code-filename {
-  font-size: 0.75rem;
-  color: var(--text-dim);
-  margin-left: 0.5rem;
+.code-tabs {
+  display: flex;
+  align-items: center;
+}
+
+.code-tab {
+  padding: 0.5rem 1rem;
+  background: #1e1e1e;
+  border-top: 0.125rem solid #007acc; /* VS code active tab blue */
+  display: flex;
+  align-items: center;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: #cccccc;
+}
+
+.code-body {
+  display: flex;
+  padding: 1rem 0;
+}
+
+.code-numbers {
+  display: flex;
+  flex-direction: column;
+  padding: 0 1rem;
+  color: #858585;
+  text-align: right;
+  user-select: none;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.hero-code-card code {
+  flex: 1;
+  padding-right: 1rem;
+  overflow-x: auto;
 }
 
 .code-line {
-  line-height: 1.8;
+  line-height: 1.6;
   display: block;
+  white-space: pre;
 }
 
-.c-keyword { color: #c792ea; }
-.c-fn { color: #82aaff; }
-.c-str { color: #c3e88d; }
-.c-comment { color: #546e7a; }
-.c-num { color: #f78c6c; }
-.c-prop { color: #ffcb6b; }
+.c-keyword { color: #569cd6; } /* VS code blue */
+.c-fn { color: #dcdcaa; } /* VS code function yellow */
+.c-str { color: #ce9178; } /* VS code string orange */
+.c-comment { color: #6a9955; } /* VS code comment green */
+.c-num { color: #b5cea8; } /* VS code number light green */
+.c-prop { color: #9cdcfe; } /* VS code property light blue */
 
 /* Stat Cards */
 .hero-stats {
@@ -231,7 +260,7 @@
   }
 
   .hero-visual {
-    display: none;
+    margin-top: 1rem;
   }
 }
 

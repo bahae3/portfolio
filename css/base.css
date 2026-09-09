@@ -63,73 +63,7 @@ body::before {
   z-index: 0;
 }
 
-/* --- Glow Orbs background (using Viewport and rem units) --- */
-.orb {
-  position: fixed;
-  border-radius: 50%;
-  filter: blur(7.5rem);
-  opacity: 0.12;
-  pointer-events: none;
-  z-index: 0;
-  animation: orb-float 8s ease-in-out infinite;
-}
-
-.orb-1 {
-  width: 60vw;
-  height: 60vw;
-  max-width: 37.5rem;
-  max-height: 37.5rem;
-  background: var(--accent);
-  top: -12.5rem;
-  left: -12.5rem;
-}
-
-.orb-2 {
-  width: 50vw;
-  height: 50vw;
-  max-width: 31.25rem;
-  max-height: 31.25rem;
-  background: var(--cyan);
-  bottom: -6.25rem;
-  right: -6.25rem;
-  animation-delay: 3s;
-}
-
-.orb-3 {
-  width: 40vw;
-  height: 40vw;
-  max-width: 25rem;
-  max-height: 25rem;
-  background: var(--gold);
-  top: 40vh;
-  left: 40vw;
-  animation-delay: 5s;
-  opacity: 0.07;
-}
-
-@keyframes orb-float {
-  0%, 100% {
-    transform: translate(0, 0) scale(1);
-  }
-  33% {
-    transform: translate(1.875rem, -1.25rem) scale(1.05);
-  }
-  66% {
-    transform: translate(-1.25rem, 0.9375rem) scale(0.97);
-  }
-}
-
-/* --- Background Grid lines (using rem units) --- */
-.grid-lines {
-  position: fixed;
-  inset: 0;
-  background-image: 
-    linear-gradient(rgba(109, 40, 217, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(109, 40, 217, 0.04) 1px, transparent 1px);
-  background-size: 3.75rem 3.75rem;
-  pointer-events: none;
-  z-index: 0;
-}
+/* --- Glow Orbs & Background Grid Removed --- */
 
 /* --- Scroll Reveal & Interaction Utilities (using rem units) --- */
 .reveal {
